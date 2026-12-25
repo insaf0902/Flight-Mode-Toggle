@@ -1,0 +1,6 @@
+id=insaf0902_flight_icon
+name=Flight Mode Toggle
+version=v1.3
+versionCode=130
+author=insaf0902
+description=Hides the flight mode icon in the status bar. Open the WebUI and turn the switch on to hide it, off to show it. It does not turn flight mode itself on or off.
